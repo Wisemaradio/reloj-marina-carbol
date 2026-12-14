@@ -567,6 +567,23 @@ body.controles-ocultos #boton-fullscreen {
     .visual { width: 86%; height: 35%; }
 }
 
+
+/* AMPLIACIÓN EXCLUSIVA DEL LOGO DERECHO: compensa el margen transparente del PNG */
+#imagen-marina.logo-png {
+    width: 56vw;
+    max-width: 94vh;
+    height: auto;
+    max-height: none;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+@media (max-width: 900px) and (orientation: portrait) {
+    #imagen-marina.logo-png {
+        width: 100vw;
+        max-width: 46vh;
+    }
+}
+
 </style>
 </head>
 
