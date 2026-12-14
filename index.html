@@ -547,6 +547,26 @@ body.controles-ocultos #boton-fullscreen {
     .visual { width: 65%; height: 28%; flex-shrink: 0; }
 }
 
+
+/* MAYOR PRESENCIA DEL LOGO PRINCIPAL */
+.reloj { width: 52%; }
+.analogico { width: 32vh; height: 32vh; }
+.visual { width: 48%; height: 100%; }
+.contenedor-imagen { width: 100%; height: 100%; }
+#imagen-marina.logo-png {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+.divisor { left: 52%; }
+@media (max-width: 900px) and (orientation: portrait) {
+    .reloj { width: 100%; }
+    .analogico { width: 26vh; height: 26vh; max-width: 49vw; max-height: 49vw; }
+    .visual { width: 86%; height: 35%; }
+}
+
 </style>
 </head>
 
